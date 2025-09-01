@@ -1,0 +1,33 @@
+<html>
+	<head>
+		<title> Rolling Die App  </title>
+		<style>
+			* { text-align:center; }
+                        h1{background-color:black;font-size:60px;color:white;}
+			img { width:400px; height:auto; }
+                        body{background-color:lightpink;"}
+                         
+		</style>
+	</head>
+	<body>
+		<h1> Roll Die </h1>
+		<form onsubmit="roll()">
+			<input type="submit"	value="Roll" style="height:50px; width:150px; font-size:24px; background-color:dimgray; color:black; border:none; border-radius:15px;"/>
+		</form>
+		<img src="d1.png" 	id="im1"/>
+
+		<script>
+			function roll()
+			{
+				event.preventDefault()
+				let im1 = document.getElementById("im1");
+				let images = ["d1.png", "d2.png", "d3.png", "d4.png", "d5.png", "d6.png"];
+				let r = parseInt(Math.random() * images.length);
+				im1.src = images[r];
+			}
+		</script>
+	</body>
+</html>
+
+
+
